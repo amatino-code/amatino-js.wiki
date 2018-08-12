@@ -1,5 +1,9 @@
 These are the principles that Amatino code attempts to adhere to. They are applicable to Amatino JS, as well as Amatino client libraries in other languages. These principles are not hard and fast rules, and are absolutely open to debate.
 
+1. Object oriented
+2. Pervasively immutable
+3. No third party dependencies
+
 ## 1. Object Oriented
 
 The Amatino API is modelled as a set of objects, and the actions that may be taken with respect to those objects. For example, the [Account](https://amatino.io/documentation/accounts) object may be created, updated, deleted, and so forth.
@@ -59,4 +63,10 @@ Amatino JS should not require the installation of third party dependencies, for 
 
 Amatino is itself a third-party dependency for whatever project might choose to integrate it. Including third-party dependencies within Amatino creates extra decision load for a developer as they consider including Amatino.
 
-### b. 
+### b. Integration complexity
+
+NPM is generally great at managing dependency hell, but it is not perfect. Failures can and do occur, especially for less-experienced developers or developers whose interest in NPM / Node.js is tangential rather than core to their project.
+
+### c. No compelling need
+
+Amatino JS is, when boiled down, a mere wrapper around HTTP requests. It is not doing anything particularly complex or algorithmically demanding. While third party dependencies may abstract away some simple tasks, the tradeoff is not worth it.
