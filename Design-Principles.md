@@ -53,7 +53,7 @@ console.log('Asset account name: ' + account.name);
 account.name = 'New name'; // throws Error
 ```
 
-* Private in the sense that the variable name, say prefixed with an underscore, hints to the developer that it is not intended for public usage, and is not publicly documented.
+`*` Private in the sense that the variable name, say prefixed with an underscore, hints to the developer that it is not intended for public usage, and is not publicly documented.
 
 ## 3. No Third Party Dependencies
 
