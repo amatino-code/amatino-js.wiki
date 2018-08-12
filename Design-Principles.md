@@ -2,7 +2,7 @@ These are the principles that Amatino code attempts to adhere to. They are appli
 
 1. [Object oriented](https://github.com/amatino-code/amatino-js/wiki/Design-Principles#1-object-oriented)
 2. [Pervasively immutable](https://github.com/amatino-code/amatino-js/wiki/Design-Principles#2-pervasive-immutability)
-3. [No third party dependencies](https://github.com/amatino-code/amatino-js/wiki/Design-Principles#3-no-third-party-dependencies
+3. [No third party dependencies](https://github.com/amatino-code/amatino-js/wiki/Design-Principles#3-no-third-party-dependencies)
 
 ## 1. Object Oriented
 
