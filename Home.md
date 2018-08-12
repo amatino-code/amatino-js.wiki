@@ -1,6 +1,6 @@
-Welcome to Amatino JS, a Node.js library for the [Amatino API](https://amatino.io/).
+Welcome to Amatino JS, a Node.js library for the [Amatino API](https://amatino.io/)
 
-## Contents
+## Wiki Contents
 
 1. Design Concepts
 2. Documentation
