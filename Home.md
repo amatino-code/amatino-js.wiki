@@ -2,7 +2,7 @@ Welcome to Amatino JS, a Node.js library for the [Amatino API](https://amatino.i
 
 ## Wiki Contents
 
-1. Design Concepts
-2. Documentation
-3. Getting Development Updates
-4. Useful Links
+1. [Design Concepts](https://github.com/amatino-code/amatino-js/wiki/Design-Principles)
+2. Documentation [Under construction]
+3. Getting Development Updates [Under construction]
+4. Useful Links [Under construction]
