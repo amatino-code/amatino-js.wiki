@@ -8,11 +8,11 @@ Users may be granted fine-grained permissions to read and or write to individual
 
 ## Properties
 
-### `.session` - _Session_
+### `.session` - [_Session_](https://github.com/amatino-code/amatino-js/wiki/Session)
 
-The Session used to retrieve or create this Entity.
+The [Session](https://github.com/amatino-code/amatino-js/wiki/Session) used to retrieve or create this Entity.
 
-_Example_: See Session object
+_Example_: See [Session](https://github.com/amatino-code/amatino-js/wiki/Session) object
 
 ---
 ### `.id` - _String_
