@@ -44,7 +44,7 @@ In practice this means that each object class should define explicit `get` and `
 ```javascript
 class Account {
   get name() { return this._name };
-  set name(x) { throw Error('Account instances are immutable. Use .update() to modify')
+  set name(x) { throw Error('Account instances are immutable. Use .update() to modify') }
 }
 
 // Later on that day...
@@ -54,6 +54,11 @@ account.name = 'New name'; // throws Error
 ```
 
 `*` Private in the sense that the variable name, say prefixed with an underscore, hints to the developer that it is not intended for public usage, and is not publicly documented.
+
+Why not use `Object.freeze()`? `.freeze()` would definitely result in less verbose class definitions. However, there are two problems with `.freeze()` that lead me to lean away:
+
+1. All static methods initialising object instances must remember to insert `.freeze()` into their execution. This feels like a Do-Not-Repeat-Yourself / Single-Source-Of-Truth violation, and could lead to accidental initialisation of mutable instances.
+2. Attempts to set a property on a frozen object fail silently, whereas the set/get design throws an explicit error. Thus set/get trades definition verbosity for friendlier failure for the developer.
 
 ## 3. No Third Party Dependencies
 
