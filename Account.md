@@ -84,6 +84,8 @@ _Example_: `"#FFFFFF"`
 
 ### static `.retrieve()`
 
+Retrieve an existing Account
+
 #### Parameters
 
 1. session: [_Session_](https://github.com/amatino-code/amatino-js/wiki/Session)
@@ -103,5 +105,74 @@ const _ = Account.retrieve(
 });
 
 ```
-
+---
 ### static `.createWithGlobalUnitDenomination()`
+
+Create a new Account denominated in a Global Unit
+
+#### Parameters
+
+1. session: [Session](https://github.com/amatino-code/amatino-js/wiki/Session)
+2. entity: [Entity](https://github.com/amatino-code/amatino-js/wiki/Entity)
+3. name: String
+4. type: [Type](https://github.com/amatino-code/amatino-js/wiki/Type)
+5. parent: Number or `null`
+6. globalUnitId: Number
+7. counterPartyEntity: String or `null`
+8. description: String
+9. colour: String or `null`
+10. callback: (Error, Account)
+
+#### Example
+
+```javascript
+const _ = Account.createWithGlobalUnitDenomination(
+  session,
+  megaCorp,
+  "Subscription income",
+  Type.revenue,
+  null,
+  5,
+  null,
+  "Sweet loot from accounting software subscriptions",
+  null,
+  (error, account) => {
+    console.log(account.name) // Logs 'Subscription income'
+]);
+```
+
+---
+### static `.createWithCustomUnitDenomination()`
+
+Create a new Account denominated in a Custom Unit
+
+#### Parameters
+
+1. session: [Session](https://github.com/amatino-code/amatino-js/wiki/Session)
+2. entity: [Entity](https://github.com/amatino-code/amatino-js/wiki/Entity)
+3. name: String
+4. type: [Type](https://github.com/amatino-code/amatino-js/wiki/Type)
+5. parent: Number or `null`
+6. customUnitId: Number
+7. counterPartyEntity: String or `null`
+8. description: String
+9. colour: String or `null`
+10. callback: (Error, Account)
+
+#### Example
+
+```javascript
+const _ = Account.createWithCustomUnitDenomination(
+  session,
+  megaCorp,
+  "Bitcoin Holdings",
+  Type.asset,
+  null,
+  3,
+  null,
+  "Bitcoin account at Coinbase",
+  null,
+  (error, account) => {
+    console.log(account.name) // Logs 'Bitcoin Holdings'
+]);
+```
