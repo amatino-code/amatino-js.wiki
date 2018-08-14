@@ -1,4 +1,4 @@
-_[Documentation](https://github.com/amatino-code/amatino-js/wiki/Entity) > Entity_
+_[Documentation](https://github.com/amatino-code/amatino-js/wiki/Documentation) > Entity_
 
 An Amatino entity is a economic unit to be described by accounting information. Entities are described by [Accounts](https://amatino.io/documentation/accounts) and Transactions.
 
@@ -116,4 +116,3 @@ _Not implemented_
 ### `.delete()`
 
 _Not implemented_
-
