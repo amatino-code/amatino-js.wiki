@@ -58,7 +58,7 @@ account.name = 'New name'; // throws Error
 Why not use `Object.freeze()`? `.freeze()` would definitely result in less verbose class definitions. However, there are two problems with `.freeze()` that lead me to lean away:
 
 1. All static methods initialising object instances must remember to insert `.freeze()` into their execution. This feels like a Do-Not-Repeat-Yourself / Single-Source-Of-Truth violation, and could lead to accidental initialisation of mutable instances.
-2. Attempts to set a property on a frozen object fail silently, whereas the set/get design throws an explicit error. Thus set/get trades definition verbosity for friendlier failure for the developer. Remember, the objective is not _stop_ a developer mutating an instance, the objective is to alert the developer to the fact that such mutation would cause undefined / undesired behaviour.
+2. Attempts to set a property on a frozen object fail silently, whereas the set/get design throws an explicit error. Thus set/get trades definition verbosity for friendlier failure for the developer. Remember, the objective is not _stop_ a developer mutating an instance, the objective is to alert the developer to the fact that such mutation would cause undefined / undesired behaviour. A silent failure is hardly an alert!
 
 ## 3. No Third Party Dependencies
 
