@@ -82,3 +82,26 @@ _Example_: `"#FFFFFF"`
 
 ## Methods
 
+### static `.retrieve()`
+
+#### Parameters
+
+1. session: [_Session_](https://github.com/amatino-code/amatino-js/wiki/Session)
+2. entity: [_Entity_](https://github.com/amatino-code/amatino-js/wiki/Entity)
+3. accountId: _Number_ - `42` 
+4. callback: (Error, Account)
+
+#### Example
+
+```javascript
+const _ = Account.retrieve(
+  session,
+  megaCorp,
+  42,
+  (error, account) => {
+    console.log(account.id) // Logs 42
+});
+
+```
+
+### static `.createWithGlobalUnitDenomination()`
