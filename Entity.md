@@ -70,7 +70,7 @@ _Example_: `true`
 
 #### Parameters
 
-1. session: Session
+1. session: _Session_
 2. name: _String_ - `"My First Entity"`
 3. description: _String_ - `"Cayman Islands holding company"`
 4. storageRegionId: [Optional]_Number_ - `4` or `null`
@@ -86,15 +86,30 @@ const _ = Entity.create(
   null,
   (error, entity) => {
     console.log(entity.name) // Logs "My First Entity"
-})
+});
 ```
 
 ### static `.retrieve()`
 
-something
+#### Parameters
 
+1. session: _Session_
+2. entityId: _String_
+3. callback: (Error, Entity)
+
+#### Example
+
+```javascript
+const _ = Entity.retrieve(
+  session,
+  "oB3cjSNKXklkJ4Tb",
+  (error, entity) => {
+    console.log(entity.id) // Logs "oB3cjSNKXklkJ4Tb"
+});
+```
 ### `.update()`
 
 _Not implemented_
 
 ### `delete()`
+
