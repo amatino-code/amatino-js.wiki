@@ -108,7 +108,7 @@ const _ = Account.retrieve(
 ---
 ### static `.createWithGlobalUnitDenomination()`
 
-Create a new Account denominated in a Global Unit
+Create a new Account denominated in a Global Unit - One of the 36 daily priced currencies available by default in Amatino.
 
 #### Parameters
 
@@ -144,7 +144,7 @@ const _ = Account.createWithGlobalUnitDenomination(
 ---
 ### static `.createWithCustomUnitDenomination()`
 
-Create a new Account denominated in a Custom Unit
+Create a new Account denominated in a Custom Unit. For example, you might have created a Custom Unit for Bitcoin, Apple stock, or hourly U.S. Dollar prices.
 
 #### Parameters
 
