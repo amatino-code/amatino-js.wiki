@@ -1,2 +1,2 @@
-[Home](https://github.com/amatino-code/amatino-js/wiki)
-[Documentation](https://github.com/amatino-code/amatino-js/wiki/Documentation)
+* [Home](https://github.com/amatino-code/amatino-js/wiki)
+* [Documentation](https://github.com/amatino-code/amatino-js/wiki/Documentation)
