@@ -37,7 +37,7 @@ _Note_: Expect the permissions graph to be refactored as an expressive object in
 #### .description - _String_
 
 Friendly description of this Entity  
-_Example_: `A company devoted to complete and utter world domination`
+_Example_: `"A company devoted to complete and utter world domination"`
 
 #### .regionId - _Number_
 
@@ -48,3 +48,6 @@ _Example_: `4`
 
 A flag indicating whether this Entity is active, or is deleted  
 _Example_: `true`
+
+## Methods
+
