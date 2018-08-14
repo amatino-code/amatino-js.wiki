@@ -67,3 +67,34 @@ _Example_: `true`
 ## Methods
 
 ### static `.create()`
+
+#### Parameters
+
+1. session: Session
+2. name: _String_ - `"My First Entity"`
+3. description: _String_ - `"Cayman Islands holding company"`
+4. storageRegionId: [Optional]_Number_ - `4` or `null`
+5. callback: (Error, Entity)
+
+#### Example
+
+```javascript
+const _ = Entity.create(
+  session,
+  "My First Entity",
+  "Cayman Islands holding company",
+  null,
+  (error, entity) => {
+    console.log(entity.name) // Logs "My First Entity"
+})
+```
+
+### static `.retrieve()`
+
+something
+
+### `.update()`
+
+_Not implemented_
+
+### `delete()`
