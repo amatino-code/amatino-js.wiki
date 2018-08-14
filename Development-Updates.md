@@ -1,0 +1,3 @@
+Follow [@AmatinoAPI on Twitter](https://twitter.com/AmatinoAPI) or subscribe to the [Amatino Development Newsletter](https://amatino.io/newsletter) to receive occasional Amatino development news.
+
+Development news is also posted to the Amatino discussion forums, and the [Amatino JS Github releases page](https://github.com/amatino-code/amatino-js/releases) is kept up to date with blog posts at each release.
