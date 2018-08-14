@@ -113,7 +113,7 @@ const _ = Entity.retrieve(
 _Not implemented_
 
 ---
-### `delete()`
+### `.delete()`
 
 _Not implemented_
 
