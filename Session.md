@@ -48,6 +48,10 @@ const _ = Session.createWithEmail(
     console.log(session.userId) // E.g. logs "46892412"
 });
 ```
+---
+### `.createWithUserId()`
+
+_Not Implemented_
 
 ---
 ### `.signature()` -> _String_
@@ -68,3 +72,8 @@ const signature = session.signature(
 );
 console.log(signature) // E.g. "yxATCPRKAAXHNiPctNQPHEGGVJF"...
 ```
+
+---
+## `.delete()`
+
+_Not Implemented_
