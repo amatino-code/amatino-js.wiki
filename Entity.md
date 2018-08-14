@@ -88,7 +88,7 @@ const _ = Entity.create(
     console.log(entity.name) // Logs "My First Entity"
 });
 ```
-
+---
 ### static `.retrieve()`
 
 #### Parameters
@@ -107,9 +107,13 @@ const _ = Entity.retrieve(
     console.log(entity.id) // Logs "oB3cjSNKXklkJ4Tb"
 });
 ```
+---
 ### `.update()`
 
 _Not implemented_
 
+---
 ### `delete()`
+
+_Not implemented_
 
