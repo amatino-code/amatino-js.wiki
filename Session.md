@@ -49,7 +49,7 @@ const _ = Session.createWithEmail(
 });
 ```
 ---
-### `.createWithUserId()`
+### static `.createWithUserId()`
 
 _Not Implemented_
 
