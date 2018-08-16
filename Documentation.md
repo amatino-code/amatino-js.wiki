@@ -29,7 +29,7 @@ Ancillary objects support interactions with primary and derived objects. For exa
 ### Ancillary
 
 * Custom Unit
-* Entry
+* [Entry](https://github.com/amatino-code/amatino-js/wiki/Entry)
 * Global Unit
 * Global Unit List
 * Ledger Row
