@@ -14,7 +14,7 @@ Ancillary objects support interactions with primary and derived objects. For exa
 
 * [Account](https://github.com/amatino-code/amatino-js/wiki/Account)
 * [Entity](https://github.com/amatino-code/amatino-js/wiki/Entity)
-* Transaction
+* [Transaction](https://github.com/amatino-code/amatino-js/wiki/Transaction)
 
 ### Derived
 
