@@ -34,7 +34,7 @@ Ancillary objects support interactions with primary and derived objects. For exa
 * Global Unit List
 * Ledger Row
 * [Session](https://github.com/amatino-code/amatino-js/wiki/Session)
-* Side
+* [Side](https://github.com/amatino-code/amatino-js/wiki/Side)
 * Transaction Version List
 * Tree Node
 * Type
