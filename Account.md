@@ -234,14 +234,14 @@ The `[Object]` Array in parameter #4 contains objects of the form: `{"account_id
 // Suppose we have two Account instances, `equipment` and `fixedAssets`.
 equipment.delete(
   fixedAssets,
-  true,
-  null,
+  false,
+  fixedAssets, // All `equipment` children will be re-parented by `fixedAssets`
   (error, deletedAccountIds) => {
     for (let i = 0; i < deletedAccountIds.length; i++) {
-      console.log('Deleted account with ID:', deletedAccountIds[i]['account_id'])
+      const deletedId = deletedAccountIds[i]['account_id']
+      console.log('Deleted account with ID:', deletedId)
     }
   }
 )'
 ```
-
 
