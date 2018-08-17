@@ -120,7 +120,7 @@ Create a new Transaction denominated in a Global Unit, e.g. U.S. Dollars
 
 1. session: [_Session_](https://github.com/amatino-code/amatino-js/wiki/Session)
 2. entity: [_Entity_](https://github.com/amatino-code/amatino-js/wiki/Entity)
-3. transactionTime: [_Date_]()
+3. transactionTime: [_Date_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)
 4. description: _String_
 5. globalUnitId: _Number_
 6. entries: [[_Entry_]](https://github.com/amatino-code/amatino-js/wiki/Entry)
@@ -155,21 +155,79 @@ Create a new Transaction denominated in a Custom Unit, e.g. a crypto-asset, stoc
 
 1. session: [_Session_](https://github.com/amatino-code/amatino-js/wiki/Session)
 2. entity: [_Entity_](https://github.com/amatino-code/amatino-js/wiki/Entity)
-3.
-4.
+3. transactionTime: [_Date_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)
+4. description: _String_
+5. customUnitId: _Number_
+6. entries: [[_Entry_]](https://github.com/amatino-code/amatino-js/wiki/Entry)
+7. callback: (Error, Transaction)
+
 
 #### Example
+
+```javascript
+const _ = Transaction.createWithCustomUnit(
+  session,
+  megaCorp,
+  Date(),
+  "Speculate on some crypto",
+  19, // ID of a Custom Unit you have created, maybe a Bitcoin
+  [
+    new Entry(Side.debit, '', coinbaseAccount, "0.00412"),
+    new Entry(Side.credit, '', bankAccount, "0.00412")
+  ],
+  (error, transaction) => {
+    console.log(transaction.description);
+  }
+)
+```
 
 ---
 ### `.update()`
 
+Modify the properties of an existing Transaction
+
 #### Parameters
 
+1. transactionTime: [_Date_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)
+2. description: _String_
+3. globalUnitId: _Number_ or `null`
+4. customUnitId: _Number_ or `null`
+5. entries: [[_Entry_]](https://github.com/amatino-code/amatino-js/wiki/Entry)
+6. callback (Error, Transaction)
+
 #### Example
+
+```javascript
+transaction.update(
+  transaction.transactionTime,
+  "Fancy new Transaction description",
+  transaction.globalUnitId,
+  transaction.customUnitId,
+  transaction.entries,
+  (error, updatedTransaction) => {
+    console.log(updatedTransaction.description);
+  }
+);
+```
 
 ---
 ### `.delete()`
 
+Delete a Transaction. In practice, the Transaction's `active` parameter is set to `false`, and it may be recovered later if desired, using `.restore()`.
+
 #### Parameters
 
+1. callback(Error, Transaction)
+
 #### Example
+
+```javascript
+transaction.delete((error, deletedTransaction) -> {
+  console.log(deletedTransaction.active); // logs `false`
+});
+```
+
+---
+### `.restore()`
+
+_Not implemented_
