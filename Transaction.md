@@ -87,10 +87,13 @@ An Array of [Entry](https://github.com/amatino-code/amatino-js/wiki/Entry) insta
 
 ## Methods
 
-### static `.create()`
+### static `.retrieve()`
 
 ---
-### static `.retrieve()`
+### static `.createWithGlobalUnit()`
+
+---
+### static `.createWithCustomUnit()`
 
 ---
 ### `.update()`
