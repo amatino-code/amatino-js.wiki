@@ -207,7 +207,41 @@ account.update(
   "New, improved account description",
   account.colour,
   (error, account) => {
-    console.log(account.name) // logs 'New, improved account name'
+    console.log(account.name); // logs 'New, improved account name'
   }
 );
 ```
+
+---
+### `.delete()`
+
+Deletes the Account. This requires some consideration: Deleting an account does not delete Transactions party to it. As such, the deletion operation requires some additional data telling Amatino what you want to happen to those Transactions. In addition, Amatino needs to know what you would like to happen to any children of this Account.
+
+The `entryReplacementAccount` is the Account to which any party Entries should be moved. If you have deleted all party Transactions, then you can specify any Account here. `deleteChildren` flags whether child Accounts should also be deleted. Finally, `newChildParentAccount` tells Amatino where surviving direct children should be re-parented. If you supply `null`, they will become new top-level Accounts. In both cases, the children's descendants retain their existing parent / child relationships.
+
+#### Parameters
+
+1. entryReplacementAccount: Account
+2. deleteChildren: Boolean 
+3. newChildParentAccount: Account or `null`
+4. callback: (Error, [Object])
+
+The `[Object]` Array in parameter #4 contains objects of the form: `{"account_id": 42}` - Wherein each Object represents a deleted Account. For example, if you delete all children, the array will contain an object specifying the ID of each deleted child, as well as the target.
+
+#### Example
+
+```javascript
+// Suppose we have two Account instances, `equipment` and `fixedAssets`.
+equipment.delete(
+  fixedAssets,
+  true,
+  null,
+  (error, deletedAccountIds) => {
+    for (let i = 0; i < deletedAccountIds.length; i++) {
+      console.log('Deleted account with ID:', deletedAccountIds[i]['account_id'])
+    }
+  }
+)'
+```
+
+
