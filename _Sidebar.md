@@ -8,3 +8,4 @@
 * [Entry](https://github.com/amatino-code/amatino-js/wiki/Entry)
 * [Session](https://github.com/amatino-code/amatino-js/wiki/Session)
 * [Side](https://github.com/amatino-code/amatino-js/wiki/Side)
+* [Type](https://github.com/amatino-code/amatino-js/wiki/Type)
