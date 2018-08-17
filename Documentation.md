@@ -37,5 +37,5 @@ Ancillary objects support interactions with primary and derived objects. For exa
 * [Side](https://github.com/amatino-code/amatino-js/wiki/Side)
 * Transaction Version List
 * Tree Node
-* Type
+* [Type](https://github.com/amatino-code/amatino-js/wiki/Type)
 * User
