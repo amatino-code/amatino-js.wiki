@@ -89,6 +89,8 @@ An Array of [Entry](https://github.com/amatino-code/amatino-js/wiki/Entry) insta
 
 ### static `.retrieve()`
 
+Retrieve an existing Transaction by its identifier.
+
 #### Parameters
 
 1. session: [_Session_](https://github.com/amatino-code/amatino-js/wiki/Session)
@@ -112,11 +114,62 @@ const _ = Transaction.retrieve(
 ---
 ### static `.createWithGlobalUnit()`
 
+Create a new Transaction denominated in a Global Unit, e.g. U.S. Dollars
+
+#### Parameters
+
+1. session: [_Session_](https://github.com/amatino-code/amatino-js/wiki/Session)
+2. entity: [_Entity_](https://github.com/amatino-code/amatino-js/wiki/Entity)
+3. transactionTime: [_Date_]()
+4. description: _String_
+5. globalUnitId: _Number_
+6. entries: [[_Entry_]](https://github.com/amatino-code/amatino-js/wiki/Entry)
+7. callback: (Error, Transaction)
+
+#### Example
+
+```javascript
+const _ = Transaction.createWithGlobalUnit(
+  session,
+  megaCorp,
+  Date(),
+  "Recognise sale of excellent good and/or service",
+  5, // happens to be the Global Unit ID of U.S. Dollars
+  [
+    new Entry(Side.debit, '', customerDeposits, "42"),
+    new Entry(Side.debit), '', cash, "378"),
+    new Entry(Side.credit, '', subscriptionRevenue, "420")
+  ],
+  (error, transaction) => {
+    console.log(transaction.description);
+  }
+)
+```
+
 ---
 ### static `.createWithCustomUnit()`
+
+Create a new Transaction denominated in a Custom Unit, e.g. a crypto-asset, stock, or currency not provided in Global Unit form.
+
+#### Parameters
+
+1. session: [_Session_](https://github.com/amatino-code/amatino-js/wiki/Session)
+2. entity: [_Entity_](https://github.com/amatino-code/amatino-js/wiki/Entity)
+3.
+4.
+
+#### Example
 
 ---
 ### `.update()`
 
+#### Parameters
+
+#### Example
+
 ---
 ### `.delete()`
+
+#### Parameters
+
+#### Example
