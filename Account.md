@@ -106,7 +106,7 @@ const _ = Account.retrieve(
 
 ```
 ---
-### static `.createWithGlobalUnitDenomination()`
+### static `.createWithGlobalUnit()`
 
 Create a new Account denominated in a Global Unit - One of the 36 daily priced currencies available by default in Amatino.
 
@@ -126,7 +126,7 @@ Create a new Account denominated in a Global Unit - One of the 36 daily priced c
 #### Example
 
 ```javascript
-const _ = Account.createWithGlobalUnitDenomination(
+const _ = Account.createWithGlobalUnit(
   session,
   megaCorp,
   "Subscription income",
@@ -142,7 +142,7 @@ const _ = Account.createWithGlobalUnitDenomination(
 ```
 
 ---
-### static `.createWithCustomUnitDenomination()`
+### static `.createWithCustomUnit()`
 
 Create a new Account denominated in a Custom Unit. For example, you might have created a Custom Unit for Bitcoin, Apple stock, or hourly U.S. Dollar prices.
 
@@ -175,4 +175,39 @@ const _ = Account.createWithCustomUnitDenomination(
   (error, account) => {
     console.log(account.name) // Logs 'Bitcoin Holdings'
 ]);
+```
+
+---
+### `.update()`
+
+Update an Account. For example, you might wish to change its name, description, or parent.
+
+#### Parameters
+
+1. name: String
+2. type: [Type](https://github.com/amatino-code/amatino-js/wiki/Type)
+3. parentAccountId: Number or `null`
+4. globalUnitId: Number or `null`
+5. customUnitId: Number or `null
+6. counterPartyEntityId: String or `null`
+7. description: String
+8. colour: String or `null`
+9. callback: (Error, Account)
+
+#### Example
+
+```javascript
+account.update(
+  "New, improved account name",
+  account.type,
+  account.parentAccountId,
+  account.globalUnitId,
+  account.customUnitId,
+  account.counterPartyEntityId,
+  "New, improved account description",
+  account.colour,
+  (error, account) => {
+    console.log(account.name) // logs 'New, improved account name'
+  }
+);
 ```
