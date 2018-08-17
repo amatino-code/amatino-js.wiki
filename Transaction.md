@@ -89,6 +89,26 @@ An Array of [Entry](https://github.com/amatino-code/amatino-js/wiki/Entry) insta
 
 ### static `.retrieve()`
 
+#### Parameters
+
+1. session: [_Session_](https://github.com/amatino-code/amatino-js/wiki/Session)
+2. entity: [_Entity_](https://github.com/amatino-code/amatino-js/wiki/Entity)
+3. transactionId: _Number_
+4. callback: (Error, Transaction)
+
+#### Example
+
+```javascript
+const _ = Transaction.retrieve(
+  session, // An instance of a Session
+  megaCorp, // The Entity that contains the target Transaction
+  42,
+  (error, transaction) => {
+    // Woot, Transaction instance retrieved!
+  }
+)
+```
+
 ---
 ### static `.createWithGlobalUnit()`
 
